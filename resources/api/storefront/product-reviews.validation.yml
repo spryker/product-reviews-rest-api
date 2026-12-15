@@ -1,12 +1,14 @@
 post:
     rating:
-        - NotBlank: ~
-        - Type:
-              type: numeric
-        - GreaterThanOrEqual:
-              value: 1
-        - LessThanOrEqual:
-              value: 5
+        - Sequentially:
+              constraints:
+                  - NotBlank: ~
+                  - Type:
+                        type: numeric
+                  - GreaterThanOrEqual:
+                        value: 1
+                  - LessThanOrEqual:
+                        value: 5
 
     summary:
         - NotBlank: ~
